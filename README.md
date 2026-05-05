@@ -1,1 +1,1 @@
-# fuzzy-journey
+# practice_git
